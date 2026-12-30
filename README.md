@@ -1,43 +1,18 @@
-<div align="right">
+# 法律 AI 助手研究与实施蓝图
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我围绕小团队怎样以较低成本做出有实际用途的法律 AI 助手，整理了市场、产品、技术和实施路线。这里保留研究材料与汇总报告，方便从结论回看依据。
 
-</div>
+## 从这里开始
 
-# legal-ai-agent-research
+| 文件或目录 | 内容 |
+| --- | --- |
+| [report/legal_ai_research_report_v3.html](report/legal_ai_research_report_v3.html) | 汇总报告 |
+| [research/](research/) | 市场、竞品、技术、数据、合规与路线的八份研究 |
 
-Research and an implementation blueprint for an accessible legal AI agent — a near-zero-cost plan for a student team.
+## 使用方法
 
-<sub>HTML · research/ and report/</sub>
+下载 report/legal_ai_research_report_v3.html 后用浏览器打开，可先看整体判断，再按需要阅读 research/ 中的分项材料。涉及政策、产品价格和服务能力的内容，实际采用前需要按原始来源核对时效。
 
----
+## 当前状态
 
-## The premise
-
-Legal advice is expensive and unevenly distributed. A student team cannot fund a law firm's tooling, so the question this research addresses is narrower: **what can be built for close to nothing, that is still genuinely useful?**
-
-The answer shapes everything downstream. It rules out fine-tuned models, dedicated infrastructure and anything requiring a licence to operate. What remains is a narrow agent over public statute and procedure, with clear limits on what it will answer.
-
-## Structure
-
-```
-research/    raw investigation — sources, prior art, legal constraints
-report/      conclusions drawn from it
-```
-
-Raw findings stay separate from the conclusions. A conclusion can be re-examined against the evidence that produced it, and the evidence does not get rewritten to fit a later argument.
-
-## What the report covers
-
-- Which legal questions are answerable from public sources, and which are not
-- Where the cost floor actually sits (hosting, model calls, data)
-- The compliance boundary — what such a tool may and may not claim to do
-- A build order for a small team
-
-## Scope
-
-This is research and a blueprint, not a deployed service. Legal conclusions carry jurisdiction limits that a general-purpose tool cannot paper over, and the report says so rather than glossing it.
-
-## License
-
-MIT
+我目前交付的是研究与实施蓝图，还没有在这个仓库上线法律服务。报告中的架构和路线属于设计方案，来源和适用范围以各篇研究正文为准。
